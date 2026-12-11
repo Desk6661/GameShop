@@ -1,0 +1,2 @@
+gameShop API : https://api.rawg.io/api/games?key=f0cd91aef5c24698af2ddf2c2f53ac8a&page_size=5
+
